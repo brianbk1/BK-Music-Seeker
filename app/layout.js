@@ -7,6 +7,9 @@ export const metadata = {
     template: "%s",
   },
   description: "Discover live music events at bars, restaurants, clubs, and venues near you. Search by zip code or city to find what's playing tonight.",
+  alternates: {
+    types: { "application/rss+xml": [{ url: "/feed", title: `${SITE.name} Blog` }] },
+  },
   openGraph: {
     siteName: SITE.name,
     type: "website",
