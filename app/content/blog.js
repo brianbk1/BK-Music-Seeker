@@ -139,6 +139,21 @@ export function CtaButton({ href, children }) {
 
 export const BLOG_POSTS = [
   {
+    slug: "philly-holiday-concerts-dec-12-22-2026",
+    title: "4 Big Philly Holiday Shows, Dec 12–22: Lord Huron, Ben Folds, TSO and Andrea Bocelli",
+    date: "2026-12-09",
+    dateLabel: "December 9, 2026",
+    city: "Philadelphia, PA",
+    venue: "The Met, Marian Anderson Hall & Xfinity Mobile Arena",
+    author: "LocalLiveMusic.ai",
+    hero: "/blog-images/philly-holiday-concerts-dec-12-22-2026-hero.png",
+    heroAlt:
+      "Orange-and-black graphic with holiday string lights and equalizer bars reading 4 big Philly holiday shows, Dec 12–22, 2026.",
+    excerpt:
+      "Four big nights in 11 days: Lord Huron at The Met, Ben Folds with the Philadelphia Orchestra, Trans-Siberian Orchestra and Andrea Bocelli at Xfinity Mobile Arena — with dates, times, room sizes and SEPTA tips.",
+    Body: PhillyHolidayBody,
+  },
+  {
     slug: "bailen-johnny-brendas-philadelphia-november-2026",
     title: "Three-Part Harmony in Fishtown: BAILEN at Johnny Brenda's",
     date: "2026-11-06",
@@ -215,6 +230,138 @@ export const BLOG_POSTS = [
 ];
 
 // ── POST BODIES ───────────────────────────────────────────────────────────────
+
+function PhillyHolidayBody() {
+  return (
+    <>
+      <p style={{ ...S.p, fontSize: "0.95rem", color: "#334155" }}>
+        The holidays are when Philadelphia's big rooms fill up. Over the next two
+        weeks, four headliners land in the city — from a 2,500-seat concert hall to a
+        21,000-seat arena — and each one is a different kind of night out.
+      </p>
+      <p style={S.p}>
+        Here's the lineup, in order, with what makes each show worth the trip and how
+        to get there without fighting for parking.
+      </p>
+
+      <LineupTable
+        columns={["Date", "Artist", "Venue", "Time", "Approx. seats"]}
+        rows={[
+          ["Sat, Dec 12", "Lord Huron", "The Met", "8 PM", "3,500"],
+          ["Wed, Dec 16", "Ben Folds + The Philadelphia Orchestra", "Marian Anderson Hall", "7 PM", "2,500"],
+          ["Sun, Dec 20", "Trans-Siberian Orchestra", "Xfinity Mobile Arena", "3 PM & 7:30 PM", "21,000"],
+          ["Tue, Dec 22", "Andrea Bocelli", "Xfinity Mobile Arena", "8 PM", "21,000"],
+        ]}
+      />
+
+      <BlogImage
+        src="/blog-images/philly-holiday-concerts-dec-12-22-2026-ig-2.png"
+        alt="The lineup: four shows with dates and venues, plus a bar chart of seats per venue — Marian Anderson Hall 2,500, The Met 3,500, Xfinity Mobile Arena 21,000."
+        caption="Room size matters: the smallest of these rooms holds about one-eighth of the arena crowd."
+      />
+
+      <h2 style={S.h2}>Sat, Dec 12: Lord Huron at The Met</h2>
+      <p style={S.p}>
+        Lord Huron's <strong style={S.b}>23 Nights at the Broken Bottle</strong> is
+        billed as a traveling residency — a short run of theater dates rather than an
+        arena tour — and Philadelphia gets one night of it at{" "}
+        <strong style={S.b}>The Met</strong> on North Broad Street, 8 PM. The Met's
+        restored opera-house room suits a band whose cinematic, reverb-soaked
+        indie-folk is built for atmosphere.
+      </p>
+
+      <h2 style={S.h2}>Wed, Dec 16: Ben Folds with The Philadelphia Orchestra</h2>
+      <p style={S.p}>
+        A one-night-only show at <strong style={S.b}>Marian Anderson Hall</strong> in
+        the Kimmel Center, 7 PM, with Steven Reineke conducting. It's part of the
+        Kimmel's 25th-anniversary celebrations, and it benefits the orchestra
+        musicians' retirement fund. Folds' piano-pop songs in full orchestral
+        arrangements are a genuinely different experience from his band shows — and
+        this is the smallest room on the list.
+      </p>
+
+      <h2 style={S.h2}>Sun, Dec 20: Trans-Siberian Orchestra (two shows)</h2>
+      <p style={S.p}>
+        TSO's 30th-anniversary winter tour brings a new staging of{" "}
+        <strong style={S.b}>The Ghosts of Christmas Eve</strong> to{" "}
+        <strong style={S.b}>Xfinity Mobile Arena</strong> for a 3 PM matinee and a
+        7:30 PM show. Expect lasers, pyro and a full rock-orchestra wall of sound. If
+        you're bringing kids, the matinee gets everyone home at a reasonable hour.
+      </p>
+
+      <h2 style={S.h2}>Tue, Dec 22: Andrea Bocelli</h2>
+      <p style={S.p}>
+        Bocelli's <strong style={S.b}>Romanza — 30th Anniversary World Tour</strong>{" "}
+        makes its Philadelphia stop at Xfinity Mobile Arena at 8 PM, and it's the last
+        date on his 2026 schedule. It's the most "dress up and make it an occasion"
+        show of the four.
+      </p>
+
+      <PickCard
+        rows={[
+          ["Lead pick", "Ben Folds + The Philadelphia Orchestra"],
+          ["Why", "One night only, smallest room, a format you rarely get"],
+          ["Date", "Wednesday, December 16, 2026, 7 PM"],
+          ["Venue", "Marian Anderson Hall, Kimmel Center (300 S. Broad St.)"],
+          ["Seats", "About 2,500"],
+          ["Good to know", "Confirm prices and availability on the official page"],
+        ]}
+      />
+
+      <h2 style={S.h2}>Getting there and getting in</h2>
+      <Callout label="Take the Broad Street Line.">
+        All three venues sit on Broad Street. The Met is a short walk from Fairmount
+        station, the Kimmel Center is at Walnut–Locust, and Xfinity Mobile Arena is at
+        the last stop on the south end — usually faster than sitting in stadium-complex
+        traffic.
+      </Callout>
+      <Callout label="Arena shows: arrive early.">
+        Big rooms mean long security lines. For TSO and Bocelli, plan to be at the
+        doors well before showtime, and if you drive, book parking ahead.
+      </Callout>
+      <Callout label="Buy from the official link first.">
+        Resale listings for these shows vary widely. Check the venue or Live Nation
+        page before you go to a reseller, and look at the matinee for TSO.
+      </Callout>
+
+      <h2 style={S.h2}>Our Local Live Pick</h2>
+      <p style={S.p}>
+        If you only do one, make it Ben Folds with the orchestra: it's a one-off, in a
+        world-class hall, at a size where you can actually see the stage. If you want
+        spectacle, TSO's matinee is the family pick.
+      </p>
+      <p style={{ ...S.p, fontWeight: 600, color: "#0f172a" }}>
+        Four nights, three rooms, one Broad Street. Go see it live.
+      </p>
+
+      <CtaButton href="https://www.livenation.com/event/1AYZk8yGkdwg9ej/andrea-bocelli-romanza-30th-anniversary-world-tour">
+        Andrea Bocelli tickets (Live Nation) →
+      </CtaButton>
+      <CtaButton href="https://www.xfinitymobilearena.com/news/detail/trans-siberian-orchestra-announces-30th-anniversary-winter-tour">
+        Trans-Siberian Orchestra at Xfinity Mobile Arena →
+      </CtaButton>
+
+      <p style={{ ...S.p, fontSize: "0.78rem", color: "#94a3b8", marginTop: "1.25rem", lineHeight: 1.6 }}>
+        <strong style={{ color: "#64748b" }}>Sources:</strong>{" "}
+        Lord Huron date and venue from the band's tour announcement (via{" "}
+        <a href="https://news.pollstar.com/?p=1223538" style={{ color: "#64748b" }}>Pollstar</a>) and ticket listings for The Met, 8 PM;{" "}
+        Ben Folds details from{" "}
+        <a href="https://www.broadwayworld.com/article/Ben-Folds-to-Perform-with-The-Philadelphia-Orchestra-20261006" style={{ color: "#64748b" }}>The Philadelphia Orchestra's announcement (BroadwayWorld)</a>{" "}
+        and the{" "}
+        <a href="https://www.inquirer.com/arts/ben-folds-philadelphia-orchestra-kimmel-center-25th-anniversary-20261005.html" style={{ color: "#64748b" }}>Philadelphia Inquirer</a>;{" "}
+        TSO from{" "}
+        <a href="https://www.xfinitymobilearena.com/news/detail/trans-siberian-orchestra-announces-30th-anniversary-winter-tour" style={{ color: "#64748b" }}>Xfinity Mobile Arena</a>;{" "}
+        Andrea Bocelli from{" "}
+        <a href="https://www.livenation.com/event/1AYZk8yGkdwg9ej/andrea-bocelli-romanza-30th-anniversary-world-tour" style={{ color: "#64748b" }}>Live Nation</a>{" "}
+        and the tour's{" "}
+        <a href="https://www.businesswire.com/news/home/20260129769874/en/" style={{ color: "#64748b" }}>Business Wire release</a>.
+        Seat counts are approximate (Xfinity Mobile Arena in concert configuration), as of December 9, 2026.
+        Times and availability change — confirm on the official page before heading out.
+      </p>
+    </>
+  );
+}
+
 
 function BailenBody() {
   return (
