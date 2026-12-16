@@ -139,6 +139,21 @@ export function CtaButton({ href, children }) {
 
 export const BLOG_POSTS = [
   {
+    slug: "ardmore-music-hall-holiday-week-dec-18-30-2026",
+    title: "Ardmore's Holiday Jam Week: 6 Nights at Ardmore Music Hall, Dec 18–30",
+    date: "2026-12-16",
+    dateLabel: "December 16, 2026",
+    city: "Ardmore, PA (Main Line)",
+    venue: "Ardmore Music Hall",
+    author: "LocalLiveMusic.ai",
+    hero: "/blog-images/ardmore-music-hall-holiday-week-dec-18-30-2026-hero.png",
+    heroAlt:
+      "Orange-and-black graphic with holiday string lights and equalizer bars reading 6 nights at Ardmore Music Hall, Dec 18–30, 2026.",
+    excerpt:
+      "Skip the city this holiday stretch: The Disco Biscuits close out their Bisco Sixer, then a Grateful Dead tribute, a Talking Heads tribute and Melvin Seals & JGB fill a roughly 600-capacity room steps from the Ardmore train station.",
+    Body: ArdmoreHolidayBody,
+  },
+  {
     slug: "philly-holiday-concerts-dec-12-22-2026",
     title: "4 Big Philly Holiday Shows, Dec 12–22: Lord Huron, Ben Folds, TSO and Andrea Bocelli",
     date: "2026-12-09",
@@ -230,6 +245,156 @@ export const BLOG_POSTS = [
 ];
 
 // ── POST BODIES ───────────────────────────────────────────────────────────────
+
+function ArdmoreHolidayBody() {
+  const L = { color: "#64748b" };
+  return (
+    <>
+      <p style={{ ...S.p, fontSize: "0.95rem", color: "#334155" }}>
+        Last week we pointed you at Philadelphia's big holiday rooms. This week, take
+        the train west instead. Between now and New Year's Eve,{" "}
+        <strong style={S.b}>Ardmore Music Hall</strong> on Lancaster Avenue has six
+        nights of jam-band and tribute shows in a room that holds roughly 600 people.
+      </p>
+      <p style={S.p}>
+        Here's the run, in order, with doors, show times and how to get there without
+        circling for parking.
+      </p>
+
+      <LineupTable
+        columns={["Date", "Artist", "Doors (GA)", "Show", "Tickets"]}
+        rows={[
+          ["Fri, Dec 18", "The Disco Biscuits (Bisco Sixer, night 4)", "7 PM", "8 PM", "From $79.18 (Tixr)"],
+          ["Sat, Dec 19", "The Disco Biscuits (night 5)", "7 PM", "8 PM", "Tixr"],
+          ["Sun, Dec 20", "The Disco Biscuits (night 6)", "7 PM", "8 PM", "Tixr"],
+          ["Sat, Dec 26", "Splintered Sunlight (Grateful Dead tribute)", "7:15 PM", "8 PM", "Tixr"],
+          ["Sun, Dec 27", "Start Making Sense (Talking Heads tribute)", "—", "8 PM", "Venue"],
+          ["Wed, Dec 30", "Melvin Seals & JGB (night 1 of 2)", "7:15 PM", "8 PM", "Tixr"],
+        ]}
+      />
+
+      <BlogImage
+        src="/blog-images/ardmore-music-hall-holiday-week-dec-18-30-2026-ig-2.png"
+        alt="The lineup: Disco Biscuits Dec 18–20, Splintered Sunlight Dec 26, Start Making Sense Dec 27, Melvin Seals & JGB Dec 30, plus a capacity chart — Ardmore Music Hall about 600, Tower Theater 3,100, Xfinity Mobile Arena 21,000."
+        caption="Room size matters: Ardmore Music Hall holds about 1/35th of an arena crowd."
+      />
+
+      <h2 style={S.h2}>Fri–Sun, Dec 18–20: The Disco Biscuits close the Bisco Sixer</h2>
+      <p style={S.p}>
+        The Philly-born jamtronica band's six-night holiday run, the{" "}
+        <strong style={S.b}>Bisco Sixer '26</strong>, started Monday and wraps up with
+        nights four, five and six this weekend. Seated doors are 6:45 PM, GA doors
+        7 PM, and the music starts at 8 PM. Saturday also includes a "VIP Powered Down
+        Set" for six-night pass holders. Tixr lists tickets from $79.18. If you only
+        catch one Biscuits night this year, a weekend show in a club this size is the
+        way to do it.
+      </p>
+
+      <h2 style={S.h2}>Sat, Dec 26: Splintered Sunlight</h2>
+      <p style={S.p}>
+        The day after Christmas, Splintered Sunlight brings its Grateful Dead tribute
+        to Ardmore: seated doors 6:45 PM, GA doors 7:15 PM, show 8 PM. It's the
+        easy-going pick of the week, good for working off the holiday leftovers.
+      </p>
+
+      <h2 style={S.h2}>Sun, Dec 27: Start Making Sense</h2>
+      <p style={S.p}>
+        A change of pace: <strong style={S.b}>Start Making Sense</strong> plays the
+        Talking Heads catalog at 8 PM. It's the one show of the week that isn't a
+        jam-band crowd, so it's a good one for the friend who doesn't know a Dead
+        bootleg from a Biscuits set.
+      </p>
+
+      <h2 style={S.h2}>Wed, Dec 30: Melvin Seals &amp; JGB</h2>
+      <p style={S.p}>
+        Keyboardist Melvin Seals and JGB keep the Jerry Garcia Band songbook alive,
+        and they open a two-night stand on Wednesday (seated doors 6:45 PM, GA doors
+        7:15 PM, show 8 PM). Night two is New Year's Eve, with an 8:30 PM show and a
+        two-day pass covering both nights.
+      </p>
+
+      <PickCard
+        rows={[
+          ["Lead pick", "The Disco Biscuits, Bisco Sixer night 5"],
+          ["Why", "Hometown band, weekend night, club-sized room"],
+          ["Date", "Saturday, December 19, 2026, 8 PM (GA doors 7 PM)"],
+          ["Venue", "Ardmore Music Hall, 23 E. Lancaster Ave., Ardmore"],
+          ["Capacity", "About 600"],
+          ["Tickets", "Tixr, from $79.18 (other prices not listed)"],
+          ["Age", "21+ unless with a parent or legal guardian"],
+        ]}
+      />
+
+      <h2 style={S.h2}>Getting there and getting in</h2>
+      <Callout label="Take the train.">
+        The venue's own FAQ says Ardmore Music Hall is less than 100 feet from tracks
+        served by SEPTA and Amtrak — that's the Paoli/Thorndale Regional Rail line,
+        stopping at Ardmore. Check the late-night return schedule before you go,
+        especially on the weekend.
+      </Callout>
+      <Callout label="Driving? Use the Cricket Ave garage.">
+        The venue recommends the parking garage on Cricket Avenue, which it says is
+        free after 6 PM. Some nearby street spots are metered.
+      </Callout>
+      <Callout label="Buy on Tixr, and pick seated or GA early.">
+        Tixr is the venue's only authorized ticket seller, and all sales are final.
+        Seated doors open 15–30 minutes before GA, and seats are limited, so decide
+        early if you want one. Bring ID: shows are 21+ unless you're with a parent or
+        guardian.
+      </Callout>
+
+      <h2 style={S.h2}>Our Local Live Pick</h2>
+      <p style={S.p}>
+        Make it the Saturday Disco Biscuits show: a hometown band in its holiday
+        tradition, in a room where you can actually see the stage. If you want
+        something lower-key, Splintered Sunlight on the 26th is the post-Christmas
+        hang.
+      </p>
+      <p style={{ ...S.p, fontWeight: 600, color: "#0f172a" }}>
+        Six nights, one room, one train stop. Go see it live.
+      </p>
+
+      <CtaButton href="https://www.tixr.com/groups/ardmoremusichall/events/the-disco-biscuits-bisco-sixer-26-210185">
+        Disco Biscuits Bisco Sixer tickets (Tixr) →
+      </CtaButton>
+      <CtaButton href="https://www.tixr.com/pr/DISCO/203286">
+        Splintered Sunlight tickets (Tixr) →
+      </CtaButton>
+      <CtaButton href="https://www.tixr.com/pr/DISCO/195534">
+        Melvin Seals &amp; JGB tickets (Tixr) →
+      </CtaButton>
+
+      <p style={{ ...S.p, fontSize: "0.78rem", color: "#94a3b8", marginTop: "1.25rem", lineHeight: 1.6 }}>
+        <strong style={L}>Sources:</strong>{" "}
+        Disco Biscuits dates, times, age policy and "from" price from the{" "}
+        <a href="https://www.tixr.com/groups/ardmoremusichall/events/the-disco-biscuits-bisco-sixer-26-210185" style={L}>Tixr event page</a>{" "}
+        and{" "}
+        <a href="https://www.jambase.com/article/disco-biscuits-tour-dates-bisco-sixer-2026" style={L}>JamBase</a>;{" "}
+        Splintered Sunlight from{" "}
+        <a href="https://www.tixr.com/pr/DISCO/203286" style={L}>Tixr</a>;{" "}
+        Start Making Sense from{" "}
+        <a href="https://www.axs.com/events/1604939" style={L}>AXS</a>;{" "}
+        Melvin Seals &amp; JGB from{" "}
+        <a href="https://app.discotech.me/events/38267214-melvin-seals-and-jgb-at-ardmore-music-hall" style={L}>Discotech</a>{" "}
+        and{" "}
+        <a href="https://www.axs.com/events/1653205" style={L}>AXS</a>;{" "}
+        parking, transit, ticketing and age policy from the{" "}
+        <a href="https://ardmoremusichall.com/faqs/" style={L}>Ardmore Music Hall FAQ</a>.
+        Capacities are approximate: Ardmore Music Hall from{" "}
+        <a href="https://www.dcmusicreview.com/venue-review-ardmore-music-hall-ardmore-pa/" style={L}>DC Music Review</a>{" "}
+        and{" "}
+        <a href="https://venuemaps.net/venues/pennsylvania/ardmore/ardmore-music-hall/" style={L}>Venuemaps</a>;{" "}
+        Tower Theater from{" "}
+        <a href="https://www.songkick.com/venues/32718-tower-theater" style={L}>Songkick</a>;{" "}
+        Xfinity Mobile Arena in concert configuration, as in our Dec 9 guide. Prices
+        other than the Disco Biscuits "from" price weren't published on the pages we
+        checked. As of December 16, 2026 — times and availability change, so confirm on
+        Tixr before heading out.
+      </p>
+    </>
+  );
+}
+
 
 function PhillyHolidayBody() {
   return (
