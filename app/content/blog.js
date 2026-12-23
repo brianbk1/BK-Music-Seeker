@@ -139,6 +139,21 @@ export function CtaButton({ href, children }) {
 
 export const BLOG_POSTS = [
   {
+    slug: "sellersville-theater-new-years-week-dec-27-jan-6-2027",
+    title: "Ring In 2027 in Bucks County: 7 Shows at the Sellersville Theater, Dec 27–Jan 6",
+    date: "2026-12-23",
+    dateLabel: "December 23, 2026",
+    city: "Sellersville, PA (Bucks County)",
+    venue: "Sellersville Theater 1894",
+    author: "LocalLiveMusic.ai",
+    hero: "/blog-images/sellersville-theater-new-years-week-dec-27-jan-6-2027-hero.png",
+    heroAlt:
+      "Orange-and-black graphic with string lights and equalizer bars reading 7 shows at the Sellersville Theater, Dec 27 – Jan 6.",
+    excerpt:
+      "Head north to Bucks County for New Year's week: a Santana tribute, two AC/DC tribute sets, three different AM Radio New Year's Eve parties and a bluegrass night, all in a 325-seat room where most parking is free.",
+    Body: SellersvilleNewYearsBody,
+  },
+  {
     slug: "ardmore-music-hall-holiday-week-dec-18-30-2026",
     title: "Ardmore's Holiday Jam Week: 6 Nights at Ardmore Music Hall, Dec 18–30",
     date: "2026-12-16",
@@ -245,6 +260,163 @@ export const BLOG_POSTS = [
 ];
 
 // ── POST BODIES ───────────────────────────────────────────────────────────────
+
+function SellersvilleNewYearsBody() {
+  const L = { color: "#64748b" };
+  return (
+    <>
+      <p style={{ ...S.p, fontSize: "0.95rem", color: "#334155" }}>
+        We started December in Philadelphia and spent last week on the Main Line. For
+        New Year's week, drive north to Bucks County. The{" "}
+        <strong style={S.b}>Sellersville Theater 1894</strong> on West Temple Avenue
+        has seven performances between Sunday, December 27 and Wednesday, January 6,
+        in a room the venue describes as "an intimate live music and comedy venue with
+        325 seats."
+      </p>
+      <p style={S.p}>
+        Three of those seven are on New Year's Eve alone. Here's the run, in order,
+        with show times, listed prices and how to save on fees.
+      </p>
+
+      <LineupTable
+        columns={["Date", "Show", "Doors", "Show time", "Listed price"]}
+        rows={[
+          ["Sun, Dec 27", "Edgardo Cintron & The Inca Band (Santana tribute)", "7 PM", "7:30 PM", "$29.50–$52"],
+          ["Wed, Dec 30", "Live Wire (AC/DC tribute), early set", "4:30 PM", "5 PM", "$35–$42"],
+          ["Wed, Dec 30", "Live Wire (AC/DC tribute), late set", "7:30 PM", "8 PM", "$35–$42"],
+          ["Thu, Dec 31", "AM Radio: 60s & 70s #1 Hits", "1:30 PM", "2 PM", "$45–$52"],
+          ["Thu, Dec 31", "AM Radio with Horns", "5:30 PM", "6 PM", "$45–$52"],
+          ["Thu, Dec 31", "AM Radio: Disco, David & Dance", "8:30 PM", "9 PM", "$50–$57"],
+          ["Wed, Jan 6", "Wintergrass: Joe Cirotti Trio + Wood Flower", "7 PM", "7:30 PM", "$25–$47"],
+        ]}
+      />
+
+      <BlogImage
+        src="/blog-images/sellersville-theater-new-years-week-dec-27-jan-6-2027-ig-2.png"
+        alt="The lineup: Edgardo Cintron & The Inca Band Dec 27, Live Wire Dec 30, three AM Radio Tribute Band New Year's Eve shows Dec 31 and Wintergrass Jan 6, plus a chart of ticket price ranges from $25–$47 for Wintergrass up to $50–$57 for the 9 PM New Year's Eve show."
+        caption="Listed price ranges on st94.com. Wintergrass has the lowest floor ($25); the 9 PM New Year's Eve party has the highest ceiling ($57)."
+      />
+
+      <h2 style={S.h2}>Sun, Dec 27: The music of Carlos Santana</h2>
+      <p style={S.p}>
+        Edgardo Cintron leads the Inca Band through the Santana songbook, with a lineup
+        the venue calls "a group of excellent, seasoned musicians." Doors are 7 PM and
+        the show is 7:30 PM, with tickets listed from $29.50 to $52. A Sunday-night
+        show the weekend after Christmas is an easy way to start the week.
+      </p>
+
+      <h2 style={S.h2}>Wed, Dec 30: Live Wire, twice</h2>
+      <p style={S.p}>
+        Live Wire bills itself as "America's most accurate and authentic AC/DC
+        tribute," and plays two sets on Wednesday: 5 PM (doors 4:30) and 8 PM (doors
+        7:30), both $35–$42. The early show is the one to pick if you have kids in tow
+        or an early morning on the 31st. Heads-up from the event page: rows A–D may
+        have an obstructed view from people dancing in front of the stage.
+      </p>
+
+      <h2 style={S.h2}>Thu, Dec 31: Three different New Year's Eve shows</h2>
+      <p style={S.p}>
+        The AM Radio Tribute Band plays three separate shows, and the theater bills them
+        as "three completely different shows": the{" "}
+        <strong style={S.b}>2 PM "60s & 70s #1 Hits"</strong> set, a{" "}
+        <strong style={S.b}>6 PM set with a horn section</strong>, and a{" "}
+        <strong style={S.b}>9 PM disco, soul and dance party</strong> with special
+        guest vocalist David Nobles, formerly of The Trammps. The 2 PM and 6 PM shows
+        are $45–$52 and were marked "Limited tix avail." when we checked; the 9 PM show
+        is $50–$57. The matinee is the low-key way to celebrate and still be home well
+        before midnight.
+      </p>
+
+      <h2 style={S.h2}>Wed, Jan 6: Wintergrass</h2>
+      <p style={S.p}>
+        Start 2027 with string-band music: the Joe Cirotti Trio, described as "a
+        well-oiled string band from the shadows of Northwest Jersey's Appalachian
+        ridge," shares the bill with Wood Flower. Doors 7 PM, show 7:30 PM, $25–$47,
+        the cheapest seat of the run. Tickets for this one are delayed mobile delivery
+        (emailed two days before the show) or printed will call ($1.50 per order).
+      </p>
+
+      <PickCard
+        rows={[
+          ["Lead pick", "NYE Party ft. AM Radio with Horns!"],
+          ["Why", "New Year's Eve, a full horn section, a 325-seat room"],
+          ["Date", "Thursday, December 31, 2026, 6 PM (doors 5:30 PM)"],
+          ["Venue", "Sellersville Theater 1894, 24 W. Temple Ave., Sellersville"],
+          ["Capacity", "325 seats"],
+          ["Tickets", "$45–$52 listed (limited availability when checked)"],
+          ["Age", "Typically no age limit; kids over 2 need a ticket"],
+        ]}
+      />
+
+      <h2 style={S.h2}>Getting there and getting in</h2>
+      <Callout label="Park free, close by.">
+        The theater's parking page says "Most parking is free in Sellersville!" There's
+        a small lot between The Washington House and the theater, a municipal lot
+        directly across the street, free street parking, and a newer municipal gravel
+        lot at the bottom of Lawn Avenue, two blocks west (enter from the road marked
+        PWWAR). The lot next to the municipal lot is private and charges a fee. Some
+        surfaces are uneven, so wear sensible shoes.
+      </Callout>
+      <Callout label="Buy at the box office to skip the fee.">
+        The FAQ says online and phone orders carry a $7.00 per-ticket processing fee,
+        which is waived for in-person box office purchases (open 10–5 Mon–Sat, 12–5
+        Sun, plus show times). On a pair of New Year's Eve seats, that's $14 back in
+        your pocket. All sales are final.
+      </Callout>
+      <Callout label="Arrive 45 minutes early.">
+        The bar opens about 45 minutes before showtime and the auditorium about 30
+        minutes before. Outside food and drink aren't allowed, and neither are
+        backpacks or large bags. For dinner first, The Washington House next door seats
+        until 8 PM Sunday–Thursday and 9 PM Friday–Saturday.
+      </Callout>
+
+      <h2 style={S.h2}>Our Local Live Pick</h2>
+      <p style={S.p}>
+        Make it the 6 PM AM Radio show on New Year's Eve: horns, big '60s and '70s hits,
+        and you're out in time for a late dinner or a midnight toast wherever you end
+        up. If you'd rather dance into 2027, the 9 PM show is the one. And if you're
+        sitting out the holiday crowds, Wintergrass on January 6 is the bargain of the
+        run.
+      </p>
+      <p style={{ ...S.p, fontWeight: 600, color: "#0f172a" }}>
+        Seven shows, one small theater, free parking. Go see it live.
+      </p>
+
+      <CtaButton href="https://www.st94.com/events/nye-party-ft-am-radio-with-horns-6-pm/">
+        AM Radio with Horns, NYE 6 PM →
+      </CtaButton>
+      <CtaButton href="https://www.st94.com/events/nye-party-ft-am-radio-disco-david-dance-9-pm/">
+        AM Radio Disco &amp; Dance Party, NYE 9 PM →
+      </CtaButton>
+      <CtaButton href="https://www.st94.com/upcoming-shows/">
+        All Sellersville Theater shows →
+      </CtaButton>
+
+      <p style={{ ...S.p, fontSize: "0.78rem", color: "#94a3b8", marginTop: "1.25rem", lineHeight: 1.6 }}>
+        <strong style={L}>Sources:</strong>{" "}
+        Dates, times, prices and descriptions from the Sellersville Theater event
+        pages:{" "}
+        <a href="https://www.st94.com/events/edgardo-cintron-the-inca-band-a-celebration-of-the-music-of-carlos-santana/" style={L}>Edgardo Cintron &amp; The Inca Band</a>,{" "}
+        <a href="https://www.st94.com/events/live-wire-the-ultimate-ac-dc-experience-5-pm-2/" style={L}>Live Wire 5 PM</a>,{" "}
+        <a href="https://www.st94.com/events/live-wire-the-ultimate-ac-dc-experience-8-pm-2/" style={L}>Live Wire 8 PM</a>,{" "}
+        <a href="https://www.st94.com/events/nye-party-ft-am-radio-60s-70s-1-hits-2-pm/" style={L}>AM Radio 2 PM</a>,{" "}
+        <a href="https://www.st94.com/events/nye-party-ft-am-radio-with-horns-6-pm/" style={L}>AM Radio 6 PM</a>,{" "}
+        <a href="https://www.st94.com/events/nye-party-ft-am-radio-disco-david-dance-9-pm/" style={L}>AM Radio 9 PM</a>{" "}
+        and{" "}
+        <a href="https://www.st94.com/events/wintergrass-ft-joe-cirotti-trio-and-wood-flower/" style={L}>Wintergrass</a>;
+        the run and the 325-seat capacity from{" "}
+        <a href="https://www.st94.com/upcoming-shows/" style={L}>Upcoming Shows</a>;
+        parking from{" "}
+        <a href="https://www.st94.com/parking/" style={L}>Where to Park</a>;
+        fees, age policy, arrival times, bag and food rules from the{" "}
+        <a href="https://www.st94.com/faqs/" style={L}>FAQs</a>. Price ranges are as
+        listed on st94.com; the theater doesn't break them down by section on these
+        pages. As of December 23, 2026. Availability changes, so confirm on st94.com
+        before heading out.
+      </p>
+    </>
+  );
+}
 
 function ArdmoreHolidayBody() {
   const L = { color: "#64748b" };
