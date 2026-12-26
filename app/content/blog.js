@@ -139,6 +139,21 @@ export function CtaButton({ href, children }) {
 
 export const BLOG_POSTS = [
   {
+    slug: "chester-county-live-music-jan-7-9-2027",
+    title: "A Chester County Music Weekend: 3 Nights in West Chester and Kennett Square, Jan 7–9",
+    date: "2026-12-26",
+    dateLabel: "December 26, 2026",
+    city: "West Chester & Kennett Square, PA (Chester County)",
+    venue: "Uptown! Knauer Performing Arts Center and The Kennett Flash",
+    author: "LocalLiveMusic.ai",
+    hero: "/blog-images/chester-county-live-music-jan-7-9-2027-hero.png",
+    heroAlt:
+      "Orange-and-black graphic with a dotted road and equalizer bars reading 3 nights of live music in small rooms, Jan 7 – Jan 9, 2027, Chester County.",
+    excerpt:
+      "Start 2027 in Chester County: a Jimmy Buffett tribute at West Chester's 327-seat Uptown!, then two nights in Kennett Square's 100-seat BYOB listening room, with all-in tickets from $15 at the door.",
+    Body: ChesterCountyWeekendBody,
+  },
+  {
     slug: "sellersville-theater-new-years-week-dec-27-jan-6-2027",
     title: "Ring In 2027 in Bucks County: 7 Shows at the Sellersville Theater, Dec 27–Jan 6",
     date: "2026-12-23",
@@ -260,6 +275,148 @@ export const BLOG_POSTS = [
 ];
 
 // ── POST BODIES ───────────────────────────────────────────────────────────────
+
+function ChesterCountyWeekendBody() {
+  const L = { color: "#64748b" };
+  return (
+    <>
+      <p style={{ ...S.p, fontSize: "0.95rem", color: "#334155" }}>
+        We closed out 2026 in Bucks County. For the first full weekend of 2027, head
+        west to Chester County, where two small rooms in two neighboring towns have three
+        shows on three straight nights: a Jimmy Buffett tribute at{" "}
+        <strong style={S.b}>Uptown! Knauer Performing Arts Center</strong> in West
+        Chester on Thursday, January 7, then Friday and Saturday at{" "}
+        <strong style={S.b}>The Kennett Flash</strong> in Kennett Square, which calls
+        itself "a 100-seat, all-ages, stage-centered, (BYOB) café-style listening room."
+      </p>
+      <p style={S.p}>
+        None of these rooms holds more than a few hundred people, and every ticket price
+        below is listed as all-in, fees included. Here's the run.
+      </p>
+
+      <LineupTable
+        columns={["Date", "Show", "Venue", "Doors", "Show time", "Listed price (all-in)"]}
+        rows={[
+          ["Thu, Jan 7", "Captain Mike & The Shipwrecked (Jimmy Buffett tribute)", "Uptown!, West Chester", "Bar 6:30 PM", "7:30 PM", "$46 ($41 members)"],
+          ["Fri, Jan 8", "Former Ruins + Andrew Joseph Connell (acoustic)", "Kennett Flash, Kennett Square", "6:30 PM", "7 PM", "$18 GA, $15 at door ($15 members)"],
+          ["Sat, Jan 9", "Dan Ciccone and The Cause", "Kennett Flash, Kennett Square", "7 PM", "8 PM", "$28 GA ($25 members)"],
+        ]}
+      />
+
+      <BlogImage
+        src="/blog-images/chester-county-live-music-jan-7-9-2027-ig-2.png"
+        alt="The lineup: Captain Mike & The Shipwrecked Jan 7 at Uptown! in West Chester, Former Ruins with Andrew Joseph Connell Jan 8 and Dan Ciccone and The Cause Jan 9 at the Kennett Flash, plus charts of all-in ticket prices ($18, $28, $46) and room sizes (100 and 327 seats)."
+        caption="Non-member all-in prices from uptownwestchester.org and kennettflash.org; room sizes from each venue's site. The Kennett Flash holds 100; Uptown!'s main stage seats 327."
+      />
+
+      <h2 style={S.h2}>Thu, Jan 7: Captain Mike & The Shipwrecked, West Chester</h2>
+      <p style={S.p}>
+        Uptown! bills Captain Mike & The Shipwrecked as "a premier Jimmy Buffett tribute,"
+        and a midwinter Thursday is a fine time for one. The show is at 7:30 PM and the
+        bar opens at 6:30 PM. Tickets are $46, or $41 for Uptown! members, with all fees
+        included. The theater is at 226 N. High Street, right in the borough's downtown,
+        so dinner on High or Gay Street before the show is easy.
+      </p>
+
+      <h2 style={S.h2}>Fri, Jan 8: Former Ruins + Andrew Joseph Connell, Kennett Square</h2>
+      <p style={S.p}>
+        The Kennett Flash lists this one as "an acoustic evening with" Former Ruins, whose
+        bio describes the band's sound as "literate indie rock," with special guest Andrew
+        Joseph Connell. Doors 6:30 PM, show 7 PM, all ages. It's the cheapest night of the
+        weekend: $18 general admission online, $15 for members and $15 at the door.
+      </p>
+
+      <h2 style={S.h2}>Sat, Jan 9: Dan Ciccone and The Cause, Kennett Square</h2>
+      <p style={S.p}>
+        Saturday brings Dan Ciccone and The Cause, described on the event page as "a
+        collective of musicians dedicated to connecting people from all walks of life."
+        Doors 7 PM, show 8 PM, all ages. Tickets are $28 general admission or $25 for
+        members, and the venue says tickets are available at the door for all shows
+        unless otherwise posted or sold out.
+      </p>
+
+      <PickCard
+        rows={[
+          ["Lead pick", "Former Ruins + Andrew Joseph Connell"],
+          ["Why", "An acoustic night in a 100-seat BYOB room, for the price of a movie"],
+          ["Date", "Friday, January 8, 2027, 7 PM (doors 6:30 PM)"],
+          ["Venue", "The Kennett Flash, 102 Sycamore Alley, Kennett Square"],
+          ["Capacity", "100 seats, general admission"],
+          ["Tickets", "$18 GA online, $15 at the door, $15 members (all-in)"],
+          ["Age", "All ages"],
+        ]}
+      />
+
+      <h2 style={S.h2}>Getting there and getting in</h2>
+      <Callout label="Bring a bottle to Kennett, and know the rules.">
+        The Kennett Flash is BYOB with a $5 fee per person who is drinking, limited to
+        "one bottle of wine or one six pack of beer or canned cocktails per person." No
+        hard liquor, and no outside food. The concession stand sells snacks and pizza from
+        La Verona (cash preferred, subject to availability).
+      </Callout>
+      <Callout label="Park on the street after 5 PM in Kennett.">
+        The venue's contact page says street parking "is typically FREE after 5pm," and
+        the Kennett Square Parking Garage nearby is a 24/7 paid lot. The small lot behind
+        the building is reserved for staff and artists until doors open. In West Chester,
+        Uptown! has no lot of its own (except accessible spaces via Patton Alley); use the
+        Chestnut Street Garage at 14 E. Chestnut Street, Lot 10 on Patton Alley, or street
+        parking, paid at kiosks or with ParkMobile.
+      </Callout>
+      <Callout label="Arrive at doors for a good seat.">
+        Seating at the Kennett Flash is general admission, first come, first served, and
+        the room is on the second floor with no elevator, so allow time for the stairs.
+        At Uptown!, the bar opens an hour before the show; the box office (610-356-2787)
+        opens two hours before every performance.
+      </Callout>
+
+      <h2 style={S.h2}>Our Local Live Pick</h2>
+      <p style={S.p}>
+        Make it Friday in Kennett Square: an acoustic set, a bottle of your choosing and a
+        $15 door ticket in a room that seats 100. If you want a party instead, Thursday's
+        Buffett tribute in West Chester is the one, and Saturday's Dan Ciccone set gives
+        you a full band to end the weekend. One more thing: Uptown!'s December 30 Dueling
+        Pianos show is already sold out, with a waitlist on the event page.
+      </p>
+      <p style={{ ...S.p, fontWeight: 600, color: "#0f172a" }}>
+        Three nights, two small rooms, one county. Go see it live.
+      </p>
+
+      <CtaButton href="https://kennettflash.org/event/former-ruins-with-special-guest-andrew-joseph-connell/kennett-flash/kennett-square-pennsylvania/">
+        Former Ruins, Fri Jan 8 →
+      </CtaButton>
+      <CtaButton href="https://kennettflash.org/event/dan-ciccone-and-the-cause/kennett-flash/kennett-square-pennsylvania/">
+        Dan Ciccone and The Cause, Sat Jan 9 →
+      </CtaButton>
+      <CtaButton href="https://uptownwestchester.org/pf/captainmike/">
+        Captain Mike & The Shipwrecked, Thu Jan 7 →
+      </CtaButton>
+
+      <p style={{ ...S.p, fontSize: "0.78rem", color: "#94a3b8", marginTop: "1.25rem", lineHeight: 1.6 }}>
+        <strong style={L}>Sources:</strong>{" "}
+        Dates, times, prices and descriptions from the event pages for{" "}
+        <a href="https://uptownwestchester.org/pf/captainmike/" style={L}>Captain Mike &amp; The Shipwrecked</a>,{" "}
+        <a href="https://kennettflash.org/event/former-ruins-with-special-guest-andrew-joseph-connell/kennett-flash/kennett-square-pennsylvania/" style={L}>Former Ruins</a>{" "}
+        and{" "}
+        <a href="https://kennettflash.org/event/dan-ciccone-and-the-cause/kennett-flash/kennett-square-pennsylvania/" style={L}>Dan Ciccone and The Cause</a>;
+        the Uptown! music calendar and sold-out Dueling Pianos show from{" "}
+        <a href="https://uptownwestchester.org/on-stage/music/" style={L}>Uptown! Music</a>{" "}
+        and{" "}
+        <a href="https://uptownwestchester.org/pf/duelingpianosdecember/" style={L}>Dueling Pianos</a>;
+        the 327-seat main stage from{" "}
+        <a href="https://uptownwestchester.org/seating-charts/" style={L}>Seating Charts</a>;
+        Uptown! parking from{" "}
+        <a href="https://uptownwestchester.org/plan-your-visit/directions-parking/" style={L}>Directions &amp; Parking</a>;
+        Kennett Flash capacity, seating and stairs from the{" "}
+        <a href="https://kennettflash.org/faqs/" style={L}>FAQs</a>, BYOB and food rules from{" "}
+        <a href="https://kennettflash.org/byob-and-food/" style={L}>BYOB &amp; Food</a>, and
+        address and parking from{" "}
+        <a href="https://kennettflash.org/contact/" style={L}>Contact</a>.  As of December 26,
+        2026. Availability
+        changes, so confirm with each venue before heading out.
+      </p>
+    </>
+  );
+}
 
 function SellersvilleNewYearsBody() {
   const L = { color: "#64748b" };
