@@ -139,6 +139,21 @@ export function CtaButton({ href, children }) {
 
 export const BLOG_POSTS = [
   {
+    slug: "bubba-bash-keswick-theatre-glenside-jan-9-2027",
+    title: "A Neil Peart Tribute Night in Glenside: Bubba Bash 2027 at the Keswick, Jan 9",
+    date: "2026-12-30",
+    dateLabel: "December 30, 2026",
+    city: "Glenside, PA (Montgomery County)",
+    venue: "Keswick Theatre",
+    author: "LocalLiveMusic.ai",
+    hero: "/blog-images/bubba-bash-keswick-theatre-glenside-jan-9-2027-hero.png",
+    heroAlt:
+      "Orange-and-black graphic with concentric drum-head rings and equalizer bars reading A Neil Peart tribute night at the Keswick, Sat, Jan 9, 2027, Montgomery County, Glenside, PA.",
+    excerpt:
+      "Head to Montgomery County for the 5th annual Bubba Bash: YYNOT and 12 guest players celebrate Neil Peart in Glenside's 1928, roughly 1,300-seat Keswick Theatre, with proceeds to Cedars-Sinai and SEPTA's Glenside Station a walk away.",
+    Body: BubbaBashKeswickBody,
+  },
+  {
     slug: "chester-county-live-music-jan-7-9-2027",
     title: "A Chester County Music Weekend: 3 Nights in West Chester and Kennett Square, Jan 7–9",
     date: "2026-12-26",
@@ -275,6 +290,137 @@ export const BLOG_POSTS = [
 ];
 
 // ── POST BODIES ───────────────────────────────────────────────────────────────
+
+function BubbaBashKeswickBody() {
+  const L = { color: "#64748b" };
+  return (
+    <>
+      <p style={{ ...S.p, fontSize: "0.95rem", color: "#334155" }}>
+        We spent the first weekend of 2027 in Chester County. For the second Saturday of
+        the year, head north of the city line to Glenside in Montgomery County, where the{" "}
+        <strong style={S.b}>Keswick Theatre</strong> hosts{" "}
+        <strong style={S.b}>Bubba Bash 2027</strong> on Saturday, January 9. AXS bills it as
+        the 5th annual event "Celebrating Neil Peart," and says the night's "Proceeds to
+        benefit Cedars-Sinai in Memory of Neil Peart."
+      </p>
+      <p style={S.p}>
+        The timing has a hook. Rush is back on the road: the band's site says Geddy Lee and
+        Alex Lifeson are playing the <em>Fifty Something</em> tour with drummer Anika Nilles,
+        and its early-2027 leg runs through South America, the UK and Europe, with no
+        Philadelphia stop on that list. If you want a night of Peart's music close to home
+        this winter, this is it.
+      </p>
+
+      <PickCard
+        rows={[
+          ["Show", "Bubba Bash 2027: Celebrating Neil Peart"],
+          ["Date", "Saturday, January 9, 2027"],
+          ["Doors / show", "7 PM / 8 PM"],
+          ["Venue", "Keswick Theatre, 291 N. Keswick Ave., Glenside"],
+          ["Capacity", "About 1,300 seats"],
+          ["Ages", "All ages (under 16 with an adult)"],
+          ["Benefits", "Cedars-Sinai, in memory of Neil Peart"],
+          ["Tickets", "AXS (prices shown at checkout)"],
+        ]}
+      />
+
+      <h2 style={S.h2}>Who's playing</h2>
+      <p style={S.p}>
+        The AXS listing leads with <strong style={S.b}>YYNOT</strong> and names twelve more
+        players: John Wesley, Jason Bittner, Tyler Warren, Greg Russell, Jack Gibson, Mike
+        Orlando, Dave Langguth, Tyme Rogers, Payton Rose Velligan, Zack James, Seven
+        Antonopoulos and Joe Bergamini. Cathy Rankin hosts. That's a big bill for one
+        evening, so plan on being in your seat when the music starts at 8 PM.
+      </p>
+
+      <BlogImage
+        src="/blog-images/bubba-bash-keswick-theatre-glenside-jan-9-2027-ig-2.png"
+        alt="The details: Bubba Bash 2027, Saturday January 9, doors 7 PM, show 8 PM, Keswick Theatre in Glenside, all ages, benefiting Cedars-Sinai, plus a room-size chart: Kennett Flash 100, Sellersville Theater 325, Uptown! West Chester 327, Ardmore Music Hall about 600, Keswick Theatre about 1,300."
+        caption="Room sizes from each venue's own site, as cited in our earlier guides; the Keswick's from its AXS venue page. It's the biggest suburban room we've covered this winter."
+      />
+
+      <h2 style={S.h2}>The Keswick's week, Jan 8–14</h2>
+      <p style={S.p}>
+        Bubba Bash sits in a busy stretch for the 1928 theater. Here's what else is on its
+        AXS calendar around it:
+      </p>
+      <LineupTable
+        columns={["Date", "Event", "Doors", "Start"]}
+        rows={[
+          ["Fri, Jan 8", "Stand By Me: The Film and Its Stars 40 Years Later", "6:30 PM", "7:30 PM"],
+          ["Sat, Jan 9", "Bubba Bash 2027 (Celebrating Neil Peart)", "7 PM", "8 PM"],
+          ["Sun, Jan 10", "Zedek Mouloud", "5 PM", "6 PM"],
+          ["Thu, Jan 14", "Night Ranger", "—", "8 PM"],
+        ]}
+      />
+      <p style={S.p}>
+        Friday's event is a screening of <em>Stand By Me</em> followed by what AXS calls a
+        "reunion and live conversation with the stars who lived it," so make Saturday your
+        music night and come back Thursday for Night Ranger.
+      </p>
+
+      <h2 style={S.h2}>Getting there and getting in</h2>
+      <Callout label="Take the train.">
+        The Keswick's venue page notes SEPTA Regional Rail service at Glenside Station,
+        "within walking distance of the venue." If you drive, there's metered street parking
+        and public lots around town, depending on the event, plus ADA-accessible spaces at
+        the theater.
+      </Callout>
+      <Callout label="Arrive at doors, and stay in.">
+        Doors open at 7 PM, an hour before the show. Re-entry is not permitted, and outside
+        food and drinks, laptops, selfie sticks and oversized bags are not allowed. There are
+        two full-service lobby bars, plus The Annex near will-call. Children over 24 months
+        need their own ticket.
+      </Callout>
+      <Callout label="Buy from AXS first.">
+        The Keswick sells through AXS, which also runs AXS Official Resale for this show.
+        Third-party resale sites were listing seats from $58 on December 30, and one notes its
+        prices "may be higher or lower than face value," so compare with AXS before you buy.
+      </Callout>
+
+      <h2 style={S.h2}>Our Local Live Pick</h2>
+      <p style={S.p}>
+        Take the train to Glenside on Saturday, January 9, get there at 7, and spend the
+        night with a dozen-plus musicians playing Neil Peart's music for a good cause. With
+        Rush's 2027 dates overseas, it's the Peart night to circle on the local calendar.
+      </p>
+      <p style={{ ...S.p, fontWeight: 600, color: "#0f172a" }}>
+        One room, one drummer's songbook, one Saturday in Glenside. Go see it live.
+      </p>
+
+      <CtaButton href="https://www.axs.com/events/1583522/bubba-bash-2027-tickets">
+        Bubba Bash 2027, Sat Jan 9 →
+      </CtaButton>
+      <CtaButton href="https://www.axs.com/venues/101020/keswick-theatre-glenside-tickets">
+        Everything at the Keswick →
+      </CtaButton>
+
+      <p style={{ ...S.p, fontSize: "0.78rem", color: "#94a3b8", marginTop: "1.25rem", lineHeight: 1.6 }}>
+        <strong style={L}>Sources:</strong>{" "}
+        Date, times, ages, lineup, host and benefit from the AXS event page for{" "}
+        <a href="https://www.axs.com/events/1583522/bubba-bash-2027-tickets" style={L}>Bubba Bash 2027</a>;
+        the Jan 8 and Jan 10 events from{" "}
+        <a href="https://www.axs.com/events/1542693/stand-by-me-tickets" style={L}>Stand By Me</a>{" "}
+        and{" "}
+        <a href="https://www.axs.com/events/1696414/zedek-mouloud-tickets" style={L}>Zedek Mouloud</a>;
+        Night Ranger, capacity, address, SEPTA, parking and house rules from the{" "}
+        <a href="https://www.axs.com/venues/101020/keswick-theatre-glenside-tickets" style={L}>Keswick Theatre venue page</a>;
+        resale listings from{" "}
+        <a href="https://americanarenas.com/venue/keswick-theatre/" style={L}>American Arenas</a>;
+        Rush's tour lineup and 2027 dates from{" "}
+        <a href="https://www.rush.com/new-rush-2027-tour/" style={L}>rush.com</a>;
+        other room sizes from the{" "}
+        <a href="https://kennettflash.org/faqs/" style={L}>Kennett Flash FAQs</a>,{" "}
+        <a href="https://www.st94.com/faqs/" style={L}>Sellersville Theater FAQs</a>,{" "}
+        <a href="https://uptownwestchester.org/seating-charts/" style={L}>Uptown! seating charts</a>{" "}
+        and{" "}
+        <a href="https://ardmoremusichall.com/faqs/" style={L}>Ardmore Music Hall FAQ</a>.
+        As of December 30, 2026. Availability changes, so confirm with the venue before
+        heading out.
+      </p>
+    </>
+  );
+}
 
 function ChesterCountyWeekendBody() {
   const L = { color: "#64748b" };
